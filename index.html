@@ -1441,7 +1441,7 @@ html.js.motore-ko #nomotore{display:block}
     if (!rd.pace.length) h += passo('<span class="muted">Solo con controindicazioni a miectomia e alcol (o alto rischio di blocco), o con un ICD già indicato: segnali al passo 7.</span>');
     for (i = 0; i < rd.pace.length; i++) { r = rd.pace[i]; h += passo(r.t + (r.c ? " " + corPill(r.c, r.l) + pgs(r.src) : pgs(r.src)) + ".", !!r.c); }
     if (s.icd) h += passo("La decisione sull'ICD non è di questo strumento: è del <b>Tool HCM SCD</b> (dai 16 anni) e, nel bambino, del calcolatore HCM Risk-Kids.");
-    h += nota("conf", "CONFRONTO Pacing, ESC 2021 (→ scheda 06, § 6.5): tre righe sul pacing AV sequenziale con AV breve nell'ostruzione ≥50 mmHg in ritmo sinusale — con altre indicazioni a pacing o ICD e sintomi refrattari o gradiente ≥50, IIb B; adulti non idonei o non disposti alla riduzione settale, IIb B; alto rischio di BAV durante l'alcolizzazione, IIb C. La 2023 tiene la stessa classe ma scende a livello C e aggiunge la riga sull'ICD bicamerale. Il Tool Modo di pacing non tratta la HCM ostruttiva.");
+    h += nota("conf", "CONFRONTO Pacing, ESC 2021 (→ scheda 06, § 6.5): tre righe sul pacing AV sequenziale con AV breve nell'ostruzione ≥50 mmHg in ritmo sinusale — con altre indicazioni a pacing o ICD e sintomi refrattari o gradiente ≥50, IIb B; adulti non idonei o non disposti alla riduzione settale, IIb B; alto rischio di BAV durante l'alcolizzazione, IIb C. La 2023 tiene la stessa classe, porta a livello C le righe che erano B e precisa quella sull'ICD: bicamerale invece del monocatetere, con gradiente ≥50 mmHg e sintomi refrattari insieme (IIb C, p. 3557). Il Tool Modo di pacing non tratta la HCM ostruttiva.");
     return h;
   }
 
